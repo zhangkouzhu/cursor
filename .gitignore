@@ -1,0 +1,4 @@
+.cursor/skills/send-email/config.local.json
+.cursor/skills/send-email/*.eml
+__pycache__/
+*.pyc

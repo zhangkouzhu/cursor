@@ -1,0 +1,8 @@
+{
+  "smtp_server": "smtp.163.com",
+  "smtp_port": 465,
+  "smtp_use_ssl": true,
+  "sender": "tsabzkz@163.com",
+  "default_recipient": "578274213@qq.com",
+  "smtp_auth_code": "set this in config.local.json or SMTP_AUTH_CODE"
+}
