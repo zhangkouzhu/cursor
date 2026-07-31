@@ -1,0 +1,2 @@
+snapshot_date,snapshot_time,account,security_name,security_code,shares,available,last_price,cost_price,market_value,pnl,pnl_pct,prev_close,day_change_pct,weight_pct,factor
+2026-01-01,15:00,普通,示例股票,600000,100,100,10.000,9.5000,1000.00,50.00,5.26%,9.900,1.01%,100.00%,示例因子
