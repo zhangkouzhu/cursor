@@ -28,6 +28,13 @@ metadata:
 
 ## 工作流程
 
+下文的 `scripts/xxx.py` 是相对技能目录的路径。从仓库根目录运行时要写全，例如：
+
+```bash
+SKILL=.cursor/skills/stock-portfolio-report
+python3 $SKILL/scripts/fetch_quotes.py 300750
+```
+
 ### 第 1 步：解析持仓，落盘快照
 
 从截图或文本提取：证券名称、持仓数量、可用数量、现价、成本价、市值、盈亏、盈亏比例。名称被截断时（如"科创芯片ET…"）先留空代码，第 2 步用现价+涨跌幅比对确认。
