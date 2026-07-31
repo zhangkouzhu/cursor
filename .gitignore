@@ -1,0 +1,8 @@
+# 本地凭据，绝不提交（仓库是公开的）
+.env
+.env.local
+**/.env
+
+# Python
+__pycache__/
+*.pyc

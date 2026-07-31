@@ -1,0 +1,2 @@
+# 唯一的第三方依赖，缺失时 render_html.py 会退化为内置简易转换器
+markdown>=3.5
